@@ -24,4 +24,8 @@ class ExerciseDayController extends Controller
 
         return redirect()->route('dashboard')->with('success', 'Pratimo dienos planas sėkmingai sukurtas!');
     }
+
+    public function show(ExerciseDay $exerciseDay){
+        return view("exerciseDay", compact("exerciseDay"));
+    }
 }

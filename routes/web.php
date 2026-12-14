@@ -3,7 +3,7 @@
 use App\Http\Controllers\ExerciseDayController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\UserController;
-use App\Models\ExerciseDay;
+// use App\Models\ExerciseDay;
 
 Route::get('/', function () {
     return view('auth.login');
@@ -23,3 +23,4 @@ Route::middleware(['auth'])->group(function () {
     Route::post('/dashboard/add-new-exercise-day', [ExerciseDayController::class, 'store'])->name('exerciseDay.store');
 });
 
+Route::get('/exercise-days/{ExerciseDay}', [ExerciseDayController::class, 'show'])->name("ExerciseDay.show");
