@@ -20,11 +20,11 @@
                                 <div class="exercise-day-item">
                                     <div class="flex justify-between">
                                         <h4 class="font-bold">{{ $plan->name }}</h4>
-                                        <div>5 pratimai</div>
+                                        <div>{{ $plan->exercises->count() }} pratimai</div>
                                     </div>
 
                                     <div class="absolute bottom-0 left-0 w-full px-[24px] pb-[24px] flex flex-col-reverse sm:flex-row justify-between items-center">
-                                        <div>Atnaujinta: 2026-01-22</div>
+                                        <div>Atnaujinta: {{ $plan->updated_at->format("d M Y") }}</div>
                                         <div class="text-[14px] flex gap-2">
                                             <div class="font-bold exe-red-text">Pir</div>
                                             <div class="">Antr</div>
