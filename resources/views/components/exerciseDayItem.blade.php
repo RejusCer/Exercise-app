@@ -1,4 +1,4 @@
-<a class="exercise-day-item" href={{ route("ExerciseDay.show", $plan->id) }}>
+<a class="exercise-day-item" href={{ route("ExerciseDay.show", $plan->slug ?: $plan->id) }}>
     <div class="flex justify-between">
         <h4 class="font-bold">{{ $plan->name }}</h4>
         <div>{{ $plan->exercises->count() }} pratimai</div>

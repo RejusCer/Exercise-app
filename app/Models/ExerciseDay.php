@@ -13,6 +13,7 @@ class ExerciseDay extends Model
 
     protected $fillable = [
         'name',
+        'slug',
     ];
 
     public function exercises()

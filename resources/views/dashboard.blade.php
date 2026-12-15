@@ -45,6 +45,14 @@
                 @enderror
             </div>
 
+            <div class="form-input-holder">
+                <div class="input-label">Slugas:</div>
+                <input type="text" id="slug" name="slug" value="{{ old('slug') }}" placeholder="" required>
+                @error("slug")
+                    <p class="error-message">{{ $message }}</p>
+                @enderror
+            </div>
+
             <button class="mt-[24px] store-btn" type="submit">Pridėti</button>
         </form>
     </div>
