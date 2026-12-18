@@ -8,9 +8,10 @@ use Illuminate\Http\Request;
 class ExerciseDayController extends Controller
 {
     public function index(){
+        $title = "Dashboard";
         $exercise_day_plans = ExerciseDay::all();
 
-        return view('dashboard', compact('exercise_day_plans'));
+        return view('dashboard', compact('title', 'exercise_day_plans'));
     }
 
     public function store(Request $request){
@@ -34,6 +35,8 @@ class ExerciseDayController extends Controller
     }
 
     public function show(ExerciseDay $exerciseDay){
-        return view("exerciseDay", compact("exerciseDay"));
+        $title = $exerciseDay->name;
+
+        return view("exerciseDay", compact("title", "exerciseDay"));
     }
 }

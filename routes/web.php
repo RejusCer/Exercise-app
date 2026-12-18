@@ -23,4 +23,4 @@ Route::middleware(['auth'])->group(function () {
     Route::post('/dashboard/add-new-exercise-day', [ExerciseDayController::class, 'store'])->name('exerciseDay.store');
 });
 
-Route::get('/exercise-days/{ExerciseDay}', [ExerciseDayController::class, 'show'])->name("ExerciseDay.show");
+Route::get('/exercise-days/{exerciseDay:slug}', [ExerciseDayController::class, 'show'])->name("ExerciseDay.show");
